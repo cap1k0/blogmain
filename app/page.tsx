@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -29,14 +30,6 @@ type Post = {
 
 const posts: Post[] = [
   {
-    title: "Historical French Text Normalization",
-    slug: "how-bruca-edits",
-    excerpt:
-      "A pilot study comparing AI-generated outputs with human normalization of historical French texts.",
-    tag: "Corpus linguistics",
-    date: "2026-11-01",
-  },
-  {
     title: "Language Bias Detection",
     slug: "how-bias-detection-works",
     excerpt:
@@ -54,20 +47,31 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-violet-600">
             Bruca
           </p>
+
           <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">
             Language Research Blog
           </h1>
+
           <p className="mt-5 text-base leading-8 text-neutral-600">
             Notes on linguistics, language acquisition, discourse analysis,
             corpus linguistics and language technology.
           </p>
+
           <nav className="mt-6 flex gap-5 text-sm text-neutral-500">
-            <Link href="/docs" className="transition hover:text-violet-700">
+            <Link
+              href="/docs"
+              className="transition hover:text-violet-700"
+            >
               Research
             </Link>
-            <Link href="/terms" className="transition hover:text-violet-700">
+
+            <Link
+              href="/terms"
+              className="transition hover:text-violet-700"
+            >
               Terms
             </Link>
+
             <a
               href="https://blog.bruca.space"
               target="_blank"
@@ -90,9 +94,16 @@ export default function HomePage() {
                 <span className="rounded-full bg-violet-50 px-3 py-1 font-medium text-violet-700">
                   {post.tag}
                 </span>
-                <time className="text-neutral-400">{post.date}</time>
+
+                <time className="text-neutral-400">
+                  {post.date}
+                </time>
               </div>
-              <h2 className="mt-4 text-xl font-semibold">{post.title}</h2>
+
+              <h2 className="mt-4 text-xl font-semibold">
+                {post.title}
+              </h2>
+
               <p className="mt-2 text-sm leading-7 text-neutral-600">
                 {post.excerpt}
               </p>
