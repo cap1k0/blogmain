@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 type Article = { title: string; slug: string; description: string; status: string };
 const projects: Article[] = [
-  { title: "Historical French Text Normalization", slug: "how-bruca-edits", description: "A pilot study comparing AI-generated outputs with human normalization of historical French texts.", status: "Pilot study" },
+  
   { title: "Language Bias Detection", slug: "how-bias-detection-works", description: "An exploratory overview of a proposed approach to identifying potentially exclusionary assumptions in text.", status: "In development" },
 ];
 
