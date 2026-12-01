@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Pipeline, WeightsChart, ReportRadar } from "./Charts";
 
 export const metadata: Metadata = {
-  title: "How our bias detection is designed",
+  title: "How  bias detection is designed",
   description:
     "A plain-language look at the planned design of Bruca's bias-detection algorithm: segmentation, lexicon rules, a context classifier, counterfactual swap tests and human review.",
   alternates: { canonical: "/docs/how-bias-detection-works" },
