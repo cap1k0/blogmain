@@ -20,7 +20,7 @@ export default function HowBiasDetectionWorks() {
         </Link>
 
         <p className="mb-2 text-sm font-medium uppercase tracking-wide text-neutral-500">Getting started</p>
-        <h1 className="mb-2 text-3xl font-medium">How our bias detection is designed</h1>
+        <h1 className="mb-2 text-3xl font-medium">How  bias detection is designed</h1>
         <p className="mb-6 text-base text-neutral-500">A short overview of the approach we are building</p>
 
         <div className="mb-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
